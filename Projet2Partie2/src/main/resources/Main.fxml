@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.MainControlleur">
+   <children>
+      <VBox alignment="CENTER">
+         <children>
+            <ScrollPane prefHeight="200.0" prefWidth="200.0">
+               <content>
+                  <GridPane fx:id="Matrice1" alignment="CENTER">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <TextField prefHeight="30.0" prefWidth="50.0" text="0" />
+                        <TextField alignment="TOP_CENTER" prefWidth="30.0" text="0" GridPane.columnIndex="1" />
+                        <TextField prefWidth="30.0" text="0" GridPane.rowIndex="1" />
+                        <TextField prefWidth="30.0" text="0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                     </children>
+                  </GridPane>
+               </content>
+            </ScrollPane>
+            <HBox alignment="CENTER">
+               <children>
+                  <TextField fx:id="NombreDeRangeesMat1" onAction="#NouvelleValeurRangeeMat1" text="2" />
+                  <Label text="X" />
+                  <TextField fx:id="NombreDeColonnesMat1" onAction="#NouvelleValeurColonneMat1" text="2" />
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets left="5.0" right="5.0" />
+         </padding>
+      </VBox>
+      <VBox alignment="CENTER" spacing="10.0">
+         <children>
+            <ChoiceBox fx:id="OptionsOperations" prefWidth="30.0" />
+         </children>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin>
+         <padding>
+            <Insets bottom="5.0" left="10.0" right="10.0" top="5.0" />
+         </padding>
+      </VBox>
+      <VBox alignment="CENTER">
+         <children>
+            <ScrollPane prefHeight="200.0" prefWidth="306.0">
+               <content>
+                  <GridPane fx:id="Matrice2" alignment="TOP_CENTER">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <TextField text="0" />
+                        <TextField text="0" GridPane.columnIndex="1" />
+                        <TextField text="0" GridPane.rowIndex="1" />
+                        <TextField text="0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                     </children>
+                  </GridPane>
+               </content>
+            </ScrollPane>
+            <HBox alignment="CENTER">
+               <children>
+                  <TextField fx:id="NombreDeRangeesMat2" onAction="#NouvelleValeurRangeeMat2" text="2" />
+                  <Label text="X" />
+                  <TextField fx:id="NombreDeColonnesMat2" onAction="#NouvelleValeurColonneMat2" text="2" />
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets left="5.0" right="5.0" />
+         </padding>
+      </VBox>
+      <VBox alignment="CENTER">
+         <children>
+            <Button fx:id="BoutonCalculer" mnemonicParsing="false" onAction="#ActionCalculer" text="Calculer" />
+            <Label text="=" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="30.0" />
+               </font>
+            </Label>
+            <Button fx:id="BoutonEffacer" mnemonicParsing="false" onAction="#ActionEffacer" text="Effacer" />
+         </children>
+         <padding>
+            <Insets left="5.0" right="5.0" />
+         </padding>
+      </VBox>
+      <VBox alignment="CENTER">
+         <children>
+            <ScrollPane prefHeight="227.0" prefWidth="306.0">
+               <content>
+                  <GridPane fx:id="MatriceResultat" alignment="TOP_CENTER">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <TextField text="0" />
+                        <TextField text="0" GridPane.columnIndex="1" />
+                        <TextField text="0" GridPane.rowIndex="1" />
+                        <TextField text="0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                     </children>
+                  </GridPane>
+               </content>
+            </ScrollPane>
+         </children>
+         <padding>
+            <Insets left="5.0" right="5.0" />
+         </padding>
+      </VBox>
+   </children>
+</HBox>
