@@ -479,7 +479,7 @@ public class JeuRush extends Application {
         if (!NomDeConfiguration.equals("")) {
             ConfigurationCourrante = NomDeConfiguration;
         }
-        JeuRush.StageCourrant.setScene(CreerNouvelleConfigurationJeu(JeuRush.ListeScenes.get(NomDeScene), NomDeConfiguration));
+        JeuRush.StageCourrant.setScene(CreerNouvelleConfigurationJeu(JeuRush.ListeScenes.get(NomDeScene), ConfigurationCourrante));
         StageCourrant.setResizable(false);
 
     }
